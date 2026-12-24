@@ -8,6 +8,28 @@ function Now(){
             </h1>
 
             <h2 className="text-left text-base sm:text-lg lg:text-xl mt-4 sm:mt-6">
+                Last updated: 12/23/2026
+            </h2>
+            <li className="text-left mt-6 sm:mt-8 max-w-sm sm:max-w-2xl break-words text-sm sm:text-base">
+                Wrapped up my co-op term at onsemi, building firmware and tools to test motor-control chips.
+            </li>
+            <li className="text-left mt-2 sm:mt-3 max-w-sm sm:max-w-2xl break-words text-sm sm:text-base">
+                Writing a CAN airspeed sensor driver for WARG's flight controller.
+            </li>
+            <li className="text-left mt-2 sm:mt-3 max-w-sm sm:max-w-2xl break-words text-sm sm:text-base">
+                Designed a power distribution board for our drone in Altium.
+            </li>
+            <li className="text-left mt-2 sm:mt-3 max-w-sm sm:max-w-2xl break-words text-sm sm:text-base">
+                Starting a laundry detector from scratch on a bare-metal STM32.
+            </li>
+
+            <div className="my-8 flex items-center gap-3" aria-hidden="true">
+                <span className="h-px flex-1 bg-gray-300 dark:bg-neutral-700" />
+                <span className="text-xs uppercase tracking-[0.2em] text-gray-500 dark:text-neutral-400">Previous updates</span>
+                <span className="h-px flex-1 bg-gray-300 dark:bg-neutral-700" />
+            </div>
+
+            <h2 className="text-left text-base sm:text-lg lg:text-xl mt-4 sm:mt-6">
                 Last updated: 4/27/2026
             </h2>
             <li className="text-left mt-6 sm:mt-8 max-w-sm sm:max-w-2xl break-words text-sm sm:text-base">
@@ -50,11 +72,7 @@ function Now(){
 
             <h2 className="mt-6">To a fun and challenging 1B term!</h2>
 
-            <div className="my-8 flex items-center gap-3" aria-hidden="true">
-                <span className="h-px flex-1 bg-gray-300 dark:bg-neutral-700" />
-                <span className="text-xs uppercase tracking-[0.2em] text-gray-500 dark:text-neutral-400">Previous updates</span>
-                <span className="h-px flex-1 bg-gray-300 dark:bg-neutral-700" />
-            </div>
+            <hr className="my-8 border-gray-300" />
 
             <h2 className="text-left">
                 Last Updated: 1/16/2026

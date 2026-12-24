@@ -100,3 +100,10 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+html, body {
+  overflow-x: clip;
+}
+#root {
+  width: 100%;
+}
